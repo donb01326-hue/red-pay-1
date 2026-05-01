@@ -19,9 +19,9 @@ const PaymentInstructions = () => {
   const [showFailure, setShowFailure] = useState(false);
 
   const amount = "6,700";
-  const accountNumber = "6805281706";
-  const bankName = "fairmoney microfinace";
-  const accountName = "AROWOJOLU ABIDEMI";
+  const accountNumber = "7050950145";
+  const bankName = "MONIEPOINT MFB";
+  const accountName = "AKINOLA GIFT OWOEYE";
   const referenceId = `REF${Date.now()}`;
 
   const copyToClipboard = (text: string, field: string) => {
