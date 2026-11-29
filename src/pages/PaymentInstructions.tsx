@@ -19,9 +19,9 @@ const PaymentInstructions = () => {
   const [showFailure, setShowFailure] = useState(false);
 
   const amount = "8,500";
-  const accountNumber = "3010348569";
-  const bankName = "MONIEPOINT MFB";
-  const accountName = "TOSIN OMOWOLE";
+  const accountNumber = "1083304087";
+  const bankName = "SMARTCASH";
+  const accountName = "AKINOLA GIFT OWOEYE ";
   const referenceId = `REF${Date.now()}`;
 
   const copyToClipboard = (text: string, field: string) => {
